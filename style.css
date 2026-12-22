@@ -1,0 +1,137 @@
+@font-face {
+  font-family: "BBBfont";
+  src: url("fonts/BBBReadMe-Regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  font-feature-settings: "liga" 1;
+}
+
+@font-face {
+  font-family: "Titre";
+  src: url("fonts/BBBManifontGrotesk-Book.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  font-feature-settings: "liga" 1;
+}
+
+:root {
+  --pal0 : #8ACDF9;
+  --pal1 : #8EBADF;
+  --pal2 : #92A7C4;
+  --pal3 : #9A818E;
+  --pal4 : #A25B58;
+  --pal5 : #AA3422;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "BBBfont", sans-serif;
+  color: var(--pal0);
+  background-color: var(--pal5);
+}
+
+body { /*Cadre princpal$*/
+  padding: 1em;
+  background-color: var(--pal5);
+}
+
+h1, h2, h3 {
+  font-family: "Titre", sans-serif;
+  color: #FFFFFF;
+}
+
+nav {
+  margin: 1em auto 3em auto;
+  width: min(75em, 100%);
+  background-color: var(--pal5);
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style-type: none;
+  gap: 2em;
+}
+
+nav li:first-child {
+  margin-right: auto;
+  font-family: "BBBfont", sans-serif;
+  font-weight: bold;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--pal0);
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+header, section {
+  margin: 2em auto;
+  width: min(75em, 100%);
+  background-color: var(--pal5);
+  padding: min(2em, 15%);
+  border-radius: 1em;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 3em;
+}
+
+.image-accueil{
+display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 3em;
+}
+
+header img {
+  width: 100%;
+  max-width: 1920px;
+  height: auto;
+  border-radius: 0;
+  object-fit: contain;
+  object-position: bottom;
+}
+
+.text-container {
+  flex: 1 1 300px;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+h6 {
+  font-size: 0.7rem;
+  color: var(--pal1);
+    margin: 0.75em 0 1em 0;
+}
+
+.text-container p {
+  margin: 0.75em 0 1em 0;
+  font-size: 1.25rem;
+}
+
+.cta-button {
+  display: inline-block;
+  text-decoration: none;
+  color: var(--pal5);
+  background-color: var(--pal1);
+  padding: 0.75em 1.25em;
+  border-radius: 0.25em;
+  font-weight: 600;
+}
