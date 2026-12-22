@@ -17,6 +17,7 @@
 }
 
 :root {
+    --blanc : #FFFFFF;
   --pal0 : #8ACDF9;
   --pal1 : #8EBADF;
   --pal2 : #92A7C4;
@@ -44,7 +45,7 @@ body { /*Cadre princpal$*/
 
 h1, h2, h3 {
   font-family: "Titre", sans-serif;
-  color: #FFFFFF;
+  color: var(--blanc-);
 }
 
 nav {
@@ -68,7 +69,7 @@ nav li:first-child {
 
 nav a {
   text-decoration: none;
-  color: var(--pal0);
+  color: var(--blanc);
 }
 
 nav a:hover {
