@@ -45,7 +45,7 @@ body { /*Cadre princpal$*/
 
 h1, h2, h3 {
   font-family: "Titre", sans-serif;
-  color: var(--blanc-);
+  color: var(--blanc);
 }
 
 nav {
