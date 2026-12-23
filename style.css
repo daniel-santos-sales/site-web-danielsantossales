@@ -72,8 +72,7 @@ nav a {
   color: var(--blanc);
 }
 
-a:hover {
-  color: var(--pal1);
+nav a:hover {
   text-decoration: underline;
 }
 
