@@ -53,6 +53,7 @@ nav {
 }
 
 nav ul {
+  color: var(--blanc);
   display: flex;
   align-items: center;
   list-style-type: none;
