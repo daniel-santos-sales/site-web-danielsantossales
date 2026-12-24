@@ -17,13 +17,11 @@
 }
 
 :root {
-  --blanc : #FFFFFF;
+  --blanc: #FFFFFF;
   --pal0 : #DAF1F1;
-  --pal1 : #8EBADF;
-  --pal2 : #92A7C4;
-  --pal3 : #9A818E;
-  --pal4 : #A25B58;
-  --pal5 : #873208;
+  --pal1 : #9FEAEA;
+  --pal2 : #E86726;
+  --pal3 : #953404;
 }
 
 * {
@@ -35,12 +33,12 @@
 html {
   font-family: "BBBfont", sans-serif;
   color: var(--pal0);
-  background-color: var(--pal5);
+  background-color: var(--pal3);
 }
 
 body { /*Cadre princpal$*/
   padding: 1em;
-  background-color: var(--pal5);
+  background-color: var(--pal3);
 }
 
 h1, h2, h3 {
@@ -51,7 +49,7 @@ h1, h2, h3 {
 nav {
   margin: 1em auto 3em auto;
   width: min(75em, 100%);
-  background-color: var(--pal5);
+  background-color: var(--pal3);
 }
 
 nav ul {
@@ -79,7 +77,7 @@ nav a:hover {
 header, section {
   margin: 2em auto;
   width: min(75em, 100%);
-  background-color: var(--pal5);
+  background-color: var(--pal3);
   padding: min(2em, 15%);
   border-radius: 1em;
 }
@@ -98,6 +96,10 @@ display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 3em;
+}
+
+header a{
+  color: var(--pal1);
 }
 
 header img {
